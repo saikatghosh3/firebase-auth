@@ -2,6 +2,7 @@ import { useState } from "react";
 import { useNavigate, Link } from "react-router-dom";
 import { useAuth } from "../Context/AuthContext";
 import "../styles/auth.css";
+import image1 from '../assets/10.jpg';
 
 const Login = () => {
   const [error, setError] = useState("");
@@ -65,17 +66,7 @@ const Login = () => {
             <h2>Welcome Back!</h2>
             <p>Sign in to continue your journey with us</p>
             <div className="auth-illustration">
-              <svg viewBox="0 0 200 200" xmlns="http://www.w3.org/2000/svg">
-                <circle cx="100" cy="100" r="80" fill="none" stroke="#38bdf8" strokeWidth="4" strokeDasharray="8 8"/>
-                <path d="M100 40 L100 160 M40 100 L160 100" stroke="#818cf8" strokeWidth="4" strokeDasharray="6 6"/>
-                <circle cx="100" cy="100" r="30" fill="url(#grad)" opacity="0.6"/>
-                <defs>
-                  <linearGradient id="grad" x1="0%" y1="0%" x2="100%" y2="100%">
-                    <stop offset="0%" style={{stopColor:"#38bdf8", stopOpacity:1}} />
-                    <stop offset="100%" style={{stopColor:"#818cf8", stopOpacity:1}} />
-                  </linearGradient>
-                </defs>
-              </svg>
+              <img src={image1} alt="" />
             </div>
           </div>
         </div>
